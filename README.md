@@ -30,7 +30,7 @@ A full-stack web application for managing a poultry farm — tracking flocks, da
 
 1. Clone the repo
    \`\`\`bash
-   git clone https://github.com/YOUR_USERNAME/eggs-n-joy.git
+   git clone https://github.com/Harish161105/eggs-n-joy.git
    cd eggs-n-joy
    \`\`\`
 
